@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(0, 0%, 15%);
+}
+
+.postcard {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 65%;
+  /* TODO: background sky gradient */
+  background: #0800ff;
+background: linear-gradient(1deg, rgba(8, 0, 255, 1) 0%, rgba(181, 213, 255, 1) 0%, rgba(94, 161, 255, 1) 50%, rgba(0, 79, 250, 1) 77%);
+}
+
+.sun {
+  position: absolute;
+  top: 60px;
+  right: 80px;
+  width: 80px;
+  height: 80px;
+  /* TODO: sun shape and glow */
+  /* TODO: sun color experiment */
+  border-radius: 200px 200px 200px 200px;
+-webkit-border-radius: 200px 200px 200px 200px;
+-moz-border-radius: 200px 200px 200px 200px;
+background: #ffe900;
+box-shadow: 0px -3px 64px 33px rgba(255,233,0,1);
+-webkit-box-shadow: 0px -3px 64px 33px rgba(255,233,0,1);
+-moz-box-shadow: 0px -3px 64px 33px rgba(255,233,0,1);
+}
+
+.hills {
+  position: absolute;
+  bottom: 30%;
+  left: -10%;
+  width: 120%;
+  height: 45%;
+  /* TODO: hills shape */
+  background: radial-gradient(
+        rgb(76,175,80),
+        rgb(0, 93, 3)
+  );
+  border-radius: 50% 50% 0 0;
+}
+
+.water {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 32%;
+  /* TODO: water color and transparency */
+  background: radial-gradient(
+        rgb(0, 110, 255),
+        rgba(0, 110, 255, 0.54)  
+  );
+   
+}
+
+.text-overlay {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: Georgia, serif;
+  /* TODO: text styling and shadow */
+  /* TODO: text color experiment */
+  
+}
